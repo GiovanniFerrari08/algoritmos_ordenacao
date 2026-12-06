@@ -1,0 +1,19 @@
+# Executáveis e objetos gerados pela compilação
+*.exe
+*.o
+*.obj
+*.out
+a.out
+
+# Resultados gerados ao rodar os algoritmos
+nomes_ordenados_crescente.txt
+nomes_ordenados_decrescente.txt
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
