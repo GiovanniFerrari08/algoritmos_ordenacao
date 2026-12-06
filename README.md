@@ -42,3 +42,13 @@ gcc menuordenacao.c -o menu
 ```
 
 Rode o `menu` na mesma pasta dos executáveis e das listas de nomes. Cada algoritmo grava o resultado em `nomes_ordenados_crescente.txt` e `nomes_ordenados_decrescente.txt`.
+
+## Exemplos
+
+Bubble Sort ordenando a lista de 500 nomes:
+
+![Bubble Sort com 500 nomes](docs/img/bubblesort-500.png)
+
+Merge Sort com a lista de 10.000 nomes:
+
+![Merge Sort com 10.000 nomes](docs/img/mergesort-10000.png)
